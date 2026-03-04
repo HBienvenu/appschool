@@ -158,8 +158,6 @@ class DatabaseSeeder extends Seeder
 
 
         // Ajouter les autres seeders ici si nécessaire
-        $this->call([
-            
-        ]);
+        $this->call([]);
     }
 }
