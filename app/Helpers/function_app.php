@@ -34,7 +34,7 @@ if (!function_exists('doitChangerMotDePasse')) {
     }
 }
 
-// Verifie le nombre de sessio existante
+// Verifie le nombre de session existante
 if (!function_exists('autreSessionExiste')) {
     function autreSessionExiste()
     {

@@ -43,7 +43,7 @@ class DatabaseSeeder extends Seeder
             Cycle::create(['name' => $cycle, 'userCreated_id' => 1, 'created_at' => now()]);
         }
 
-        // Enregistrement des groupes scolaires
+        // Enregistrement desD groupes scolaires
         DB::table('groupes')->insert([
             ['name' => 'Groupe A', 'userCreated_id' => 1, 'created_at' => now()],
         ]);
